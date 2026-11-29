@@ -5,13 +5,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soch-ship-it/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/soch-ship-it/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
+  <a href="https://github.com/z99wE/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/z99wE/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/v/soloknuckle" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/dm/soloknuckle" alt="npm downloads"></a>
   <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="511 tests passing">
   <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage">
   <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License: ISC"></a>
   <img src="https://img.shields.io/node/v/soloknuckle" alt="Node.js >= 20">
+  <a href="https://glama.ai/mcp/servers/z99wE/soloknuckle"><img src="https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg" alt="z99wE/soloknuckle MCP server"></a>
+  [![AllMCPs Verified](https://allmcps.com/api/badge/soloknuckle)](https://allmcps.com/mcp/soloknuckle?verify=3797b6d5-947b-4eb1-95f6-abdecfc9a3ab)
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
@@ -595,7 +597,7 @@ npm update soloknuckle --save-dev
 Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup:
 
 ```bash
-git clone https://github.com/soch-ship-it/soloknuckle.git
+git clone https://github.com/z99wE/soloknuckle.git
 cd soloknuckle
 npm install
 npm test
